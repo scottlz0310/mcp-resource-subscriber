@@ -18,7 +18,7 @@ pnpm add --global resource-bridge-cli
 resource-bridge-cli --version
 ```
 
-Node `>=26.10.0` が必要です。このrepoのパッケージマネージャーは `pnpm@12.6.0` です。
+Node `>=26.15.0` が必要です（`package.json` の `engines`）。このrepoの開発では、Nodeの版を `mise.toml`、pnpmの版を `package.json` の `packageManager` で固定しています。
 
 ## 購読して結果を受け取る
 
@@ -234,6 +234,10 @@ refresh時のロック待機・discovery・ネットワーク呼び出しも `--
 ## 開発とテストfixture
 
 ```bash
+# Node を入れる（版は mise.toml）。mise install は PATH に入れないため、
+# mise activate で有効化するか、コマンドに mise exec -- を付ける
+mise install
+
 pnpm install --frozen-lockfile
 pnpm run check
 pnpm run build

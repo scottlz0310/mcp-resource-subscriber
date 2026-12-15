@@ -13,7 +13,7 @@ protocolは `2026-07-28` に固定し、legacyへフォールバックしない�
 
 ## 必須コマンド
 
-現行 `package.json` とCIを正本とする。Node `>=26.10.0`、`pnpm@12.6.0`。lockfileは `pnpm-lock.yaml` のみ。
+現行 `package.json` とCIを正本とする。Nodeの版は `mise.toml`（`mise install` で入れる。`mise activate` で有効化するか、コマンドに `mise exec --` を付ける）、pnpmの版は `package.json` の `packageManager`（Dockerfile の corepack が読むため、`mise.toml` には重ねない）。lockfileは `pnpm-lock.yaml` のみ。
 
 ```bash
 pnpm install --frozen-lockfile

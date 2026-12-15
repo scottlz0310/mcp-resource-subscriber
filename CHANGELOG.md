@@ -14,6 +14,7 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 
 ### Changed
 
+- Node.js の版を、ワークフローの直書きから `mise.toml` に移し、CI は `jdx/mise-action` で入れるようにした（pnpm は、Dockerfile の corepack が `packageManager` を読むため、`package.json` のまま）。開発の準備に `mise install` が必要になる。pnpm のストアのキャッシュ（`setup-node` の `cache: pnpm`）は使わなくなった。
 - Biome 2.6.5のフォーマット結果に合わせ、CHANGELOGとレビュー購読skill文書を整形した。
 
 ### Documentation
