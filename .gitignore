@@ -8,3 +8,7 @@ yarn-debug.log*
 yarn-error.log*
 pnpm-debug.log*
 .pnpm-store/
+
+# 環境変数（テンプレートだけ追跡する）
+.env.*
+!.env.example
