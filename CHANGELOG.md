@@ -11,6 +11,10 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 
 - 共有 lint（`scottlz0310/.github` の `workflow-lint` と `version-lint`）を、commit 時（lefthook）と CI に導入した。ワークフローの構文と、`mise.toml` と Dockerfile の Node.js の版の一致を検査する。
 
+### Changed
+
+- `renovate.json` に `languages/nodejs-docker` を追加した。`mise.toml` と Dockerfile の Node.js を 1 本の PR にまとめ、同じ版にそろえる。Renovate が Dockerfile だけを先に更新し、`version-lint` が失敗して自動マージが止まっていた（#318）。
+
 ### Fixed
 
 - GitHub Actions の CI にジョブ単位の最小権限を明示し、Code scanning の権限未指定の指摘に対応。
